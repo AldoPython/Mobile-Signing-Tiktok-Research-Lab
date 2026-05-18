@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.env
+*.log
+PRIVATE_*
+private_references/
+sign_generate.py
+signing_hook_context.md
